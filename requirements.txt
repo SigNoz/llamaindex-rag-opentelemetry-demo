@@ -46,7 +46,7 @@ joblib==1.5.1
 langfuse==3.2.1
 llama-cloud==0.1.32
 llama-cloud-services==0.6.43
-llama-index==0.12.52
+llama-index==0.13.0
 llama-index-agent-openai==0.4.12
 llama-index-cli==0.4.4
 llama-index-core==0.12.52.post1
