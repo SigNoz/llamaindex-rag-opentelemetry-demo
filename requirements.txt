@@ -64,7 +64,7 @@ llama-index-workflows==1.2.0
 llama-parse==0.6.43
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
-marshmallow==3.26.1
+marshmallow==3.26.2
 mdurl==0.1.2
 multidict==6.6.3
 mypy_extensions==1.1.0
